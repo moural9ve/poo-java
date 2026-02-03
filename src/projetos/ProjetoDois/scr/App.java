@@ -1,6 +1,6 @@
+package projetos.ProjetoDois.scr;
+import projetos.ProjetoDois.scr.entities.Product;
 import java.util.Scanner;
-
-import entities.Product;
 
 public class App {
     /*
@@ -40,7 +40,8 @@ public class App {
                     System.out.print("Digite a quantidade que deseja adicionar no estoque: ");
                     int addProduct = sc.nextInt();
                     produto.addProducts(addProduct);
-                    System.out.println("Informações do produto atualizadas: "+produto.toString() );
+                    System.out.println("Informações do produto atualizadas: "+produto.toString());
+                    break;
                 case 2:
                     System.out.print("Digite a quantidade que deseja remover do estoque: ");
                     int removeProduct = sc.nextInt();
