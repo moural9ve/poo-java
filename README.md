@@ -1,17 +1,21 @@
-🧩 Repositório de Estudos — Programação Orientada a Objetos em Java
+🧩 Programação Orientada a Objetos em Java
 
-Este repositório reúne meus estudos, exercícios e pequenos projetos desenvolvidos para praticar os principais conceitos de Programação Orientada a Objetos (POO) em Java.
-Os projetos estão organizados dentro da pasta projetos, cada um com sua própria estrutura interna, permitindo aprendizado modular e progressivo.
+Bem-vindo ao meu repositório de estudos de Programação Orientada a Objetos (POO) em Java.
+Aqui registro minha evolução através de exercícios, exemplos e pequenos projetos que aplicam os pilares essenciais da linguagem e boas práticas de desenvolvimento back-end.
 
-🎯 Objetivo
+🚀 Objetivo
 
-Desenvolver uma base sólida em POO, praticando:
+Fortalecer minha base em Java por meio da criação de aplicações orientadas a objetos, com código limpo, organizado e focado em boas práticas de modelagem.
 
-Classes e objetos
+🧠 Tópicos Estudados
 
-Atributos e métodos
+Classes e Objetos
+
+Atributos e Métodos
 
 Construtores
+
+Sobrecarga e Sobrescrita
 
 Encapsulamento
 
@@ -26,36 +30,32 @@ Organização de pacotes
 Boas práticas de modelagem
 
 📂 Estrutura do Repositório
-.
-├── .vscode/        # Configurações do VS Code
-├── bin/            # Arquivos compilados
-│   └── projetos/   # Projetos compilados
-├── lib/            # Dependências adicionais
+/
 └── src/
-    └── exemplos    # Exemplos de estudo
-    └── projetos/   # Projetos em Java
+    ├── exemplos/     # Exemplos de estudo
+    └── projetos/     # Projetos práticos em Java
 
 📚 Projetos Atuais
 
-ProjetoUm — conceitos iniciais, classes básicas e primeiros exercícios
+ProjetoUm — primeiros conceitos da linguagem, classes básicas e exercícios iniciais
 
-ProjetoDois — evolução do aprendizado com novas entidades
+ProjetoDois — aprofundamento da estrutura com novas entidades e mais prática
 
 (Novos projetos serão adicionados conforme avanço nos estudos.)
 
 ▶️ Como Executar
 
-Abra o repositório no Visual Studio Code
+Abra o repositório no Visual Studio Code ou outra IDE de sua preferência
 
 Certifique-se de que o Java está configurado corretamente
 
-Acesse o projeto desejado dentro de src/projetos/
+Acesse o projeto dentro de src/projetos/
 
-Execute o arquivo principal (geralmente App.java)
+Execute o arquivo principal (App.java)
 
-Os arquivos compilados serão enviados automaticamente para bin/
+Os arquivos compilados serão gerados automaticamente em bin/
 
-🛠️ Tecnologias
+🛠️ Tecnologias Utilizadas
 
 Java
 
@@ -63,6 +63,7 @@ Visual Studio Code
 
 Git & GitHub
 
-📌 Observação
+📌 Sobre este repositório
 
-Este repositório será atualizado conforme eu avançar nos estudos, adicionando novos exercícios e pequenos projetos para reforçar conceitos.
+Este repositório é meu espaço contínuo de aprendizado.
+Novos exercícios, desafios e pequenos projetos serão adicionados ao longo da minha jornada como desenvolvedor Java focado em back-end.
