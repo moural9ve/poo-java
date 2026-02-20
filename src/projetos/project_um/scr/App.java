@@ -1,7 +1,7 @@
-package projetos.ProjetoUm.scr;
+package projetos.project_um.scr;
 import java.util.Scanner;
 
-import projetos.ProjetoUm.scr.entities.Triangulo;
+import projetos.project_um.scr.entities.Triangulo;
 
 public class App {
     /*

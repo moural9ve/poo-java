@@ -1,4 +1,4 @@
-package projetos.ProjetoUm.scr.entities;
+package projetos.project_um.scr.entities;
 
 public class Triangulo {
 

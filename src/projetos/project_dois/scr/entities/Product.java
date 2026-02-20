@@ -1,4 +1,4 @@
-package projetos.ProjetoDois.scr.entities;
+package projetos.project_dois.scr.entities;
 
 public class Product {
     public String name;

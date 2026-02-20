@@ -1,6 +1,7 @@
-package projetos.ProjetoDois.scr;
-import projetos.ProjetoDois.scr.entities.Product;
+package projetos.project_dois.scr;
 import java.util.Scanner;
+
+import projetos.project_dois.scr.entities.Product;
 
 public class App {
     /*
